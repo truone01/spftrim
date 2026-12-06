@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://spftrim.klagis.com/sitemap.xml
